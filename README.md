@@ -21,8 +21,18 @@ Each Section contains a number of units. **Below Table Link** containing informa
 
 ## Table of contents
 
+- **[NEW!] Ultimate AWS CCP Study Guide (The Final System)**
+  - [Part 1: Master AWS CCP Notes](./final-notes/01_master_notes.md)
+  - [Part 2: High Frequency Exam Topics](./final-notes/02_high_frequency_topics.md)
+  - [Part 3: Keyword → Answer Mapping](./final-notes/03_keyword_mapping.md)
+  - [Part 4: Service Comparison Matrix](./final-notes/04_service_comparisons.md)
+  - [Part 5: Exam Trap Analysis](./final-notes/05_exam_traps.md)
+  - [Part 6: Flashcards](./final-notes/06_flashcards.md)
+  - [Part 7: One-Page Cheat Sheet](./final-notes/07_cheat_sheet.md)
+  - [Part 8: AWS Mindmap Structure](./final-notes/08_mindmap_structure.md)
+  - [Part 9: Wrong Answer Analysis](./final-notes/09_wrong_answer_analysis.md)
+
 - [Mind Map for outlining essential topics](https://kananinirav.com/mind-map-aws-ccp.html)
-- [Study Guide](./study-guide.md)
 - [Cloud Computing](./sections/cloud_computing.md)
   - What is Cloud Computing?, AWS Global Infrastructure, Shared Responsibility Model
 - [IAM: Identity Access & Management](./sections/iam.md)
